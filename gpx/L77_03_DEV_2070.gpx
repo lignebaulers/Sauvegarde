@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Guidage lignes TEC" xmlns="http://www.topografix.com/GPX/1/1" xmlns:osmand="https://osmand.net">
+<metadata><name>L77_03_DEV_2070</name><desc>Avis 2070 : déviation entre « NIVELLES Grand Place » et « NIVELLES Athénée » || Avis 2070 – Du 23/11 au 11/12/2026 (travaux au carrefour Faubourg de Charleroi / boulevard de la Dodaine / boulevard Charles Van Pée à Nivelles). Ligne 77 (72 le week-end), vers la gare : à la rue de Saintes, continuer jusqu'aux feux et prendre en face l'avenue Général Jacques ; à droite rue Fief de Rognon et desservir le quartier des Quatre Vents en sens inverse (Vert Chemin, Place de l'Euros, rue du Zéphyr, chemin de Stoisy, chaussée de Charleroi vers le nord) ; pour reprendre, à droite avenue Général Jacques vers la gare. Vers la Grand-Place : pas de déviation. Les arrêts « Faubourg de Charleroi », « Gendarmerie », « Chemin de Stoisy », « Place de l'Euros », « Vert Chemin » et « Fief de Rognon » sont assurés aux arrêts correspondants en sens inverse. Remarque : si la traversée du carrefour en venant du Faubourg de Charleroi est fermée, prendre à droite le boulevard Charles Van Pée et directement à gauche la rue de Saintes. Tracé : morceaux des lignes 72 (avenue Général Jacques vers l'est) et 77 (quartier des Quatre Vents) pris dans leur sens ; virages imposés par l'avis ; confirmé par les positions GPS des bus depuis le 24/11.</desc></metadata>
+<wpt lat="50.588801" lon="4.310405"><name>01 NIVELLES Shopping</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.588421" lon="4.309900"><name>02 NIVELLES Shopping</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.590017" lon="4.314031"><name>03 NIVELLES Route de Petit-Roeulx</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.591718" lon="4.313149"><name>04 NIVELLES Sainte-Barbe</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.595577" lon="4.312158"><name>05 NIVELLES Panier Vert</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.595430" lon="4.314945"><name>06 NIVELLES Résidence Samiette</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.596093" lon="4.318282"><name>07 NIVELLES Hôpital</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.594892" lon="4.319608"><name>08 NIVELLES Collège (Bd de la Batterie)</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.597102" lon="4.323998"><name>09 NIVELLES Grand Place</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.592959" lon="4.332533"><name>10 NIVELLES Fief de Rognon (sens inverse – avis 2070)</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.589043" lon="4.336142"><name>11 NIVELLES Vert Chemin (sens inverse – avis 2070)</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.586708" lon="4.336133"><name>12 NIVELLES Place de l'Euros (sens inverse – avis 2070)</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.588273" lon="4.333922"><name>13 NIVELLES Rue de Zéphyr (sens inverse – avis 2070, pas cité dans le texte de l'avis : à confirmer)</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.588529" lon="4.331947"><name>14 NIVELLES Chemin de Stoisy (sens inverse – avis 2070)</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.592134" lon="4.328319"><name>15 NIVELLES Gendarmerie (sens inverse – avis 2070)</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.594411" lon="4.327081"><name>16 NIVELLES Faubourg de Charleroi (sens inverse – avis 2070)</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.593953" lon="4.334086"><name>17 NIVELLES Athénée</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.595143" lon="4.338299"><name>18 NIVELLES Aiglon</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.597794" lon="4.346103"><name>19 NIVELLES Avenue du Centenaire</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.599150" lon="4.347876"><name>20 NIVELLES Val Riant</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.599227" lon="4.343637"><name>21 NIVELLES Cité Maillebotte</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.600907" lon="4.335696"><name>22 NIVELLES Rue Willame (Gare)</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.602648" lon="4.338077"><name>23 NIVELLES Quatre Colonnes</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.603467" lon="4.340838"><name>24 NIVELLES Rue du Chêne</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.601627" lon="4.344104"><name>25 NIVELLES Square des Nations-Unies</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.600624" lon="4.348104"><name>26 NIVELLES Allée des Roses</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.600356" lon="4.352870"><name>27 NIVELLES Vieux Chemin de Wavre</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.603295" lon="4.349914"><name>28 NIVELLES Allée des Primevères</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.605786" lon="4.345674"><name>29 BAULERS Avenue des Lilas</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.606277" lon="4.348570"><name>30 BAULERS Cité Baulers</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.606705" lon="4.352977"><name>31 BAULERS Trigodet</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.607748" lon="4.360631"><name>32 BAULERS Alzémont</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.609967" lon="4.364717"><name>33 BAULERS Hameau</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.611994" lon="4.360134"><name>34 BAULERS Rue aux Cailloux</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.613413" lon="4.352913"><name>35 BAULERS Eglise</name><type>Arrêts déviation</type><extensions><osmand:icon>highway_bus_stop</osmand:icon><osmand:background>circle</osmand:background><osmand:color>#e30613</osmand:color></extensions></wpt>
+<wpt lat="50.595575" lon="4.327061"><name>▶ DÉBUT DÉVIATION – avis 2070 : aux feux, tout droit avenue Général Jacques, puis à droite rue Fief de Rognon (quartier des Quatre Vents en sens inverse)</name><type>Début / fin de déviation</type><extensions><osmand:icon>special_flag_start</osmand:icon><osmand:background>square</osmand:background><osmand:color>#9c27b0</osmand:color></extensions></wpt>
+<wpt lat="50.595575" lon="4.327061"><name>Carrefour du Faubourg de Charleroi : à droite avenue Général Jacques vers la gare (2e passage, ne pas reprendre la rue Fief de Rognon)</name><type>Début / fin de déviation</type><extensions><osmand:icon>special_arrow_right</osmand:icon><osmand:background>square</osmand:background><osmand:color>#9c27b0</osmand:color></extensions></wpt>
+<wpt lat="50.594238" lon="4.332139"><name>◀ FIN DÉVIATION – avis 2070 : itinéraire normal</name><type>Début / fin de déviation</type><extensions><osmand:icon>special_flag_finish</osmand:icon><osmand:background>square</osmand:background><osmand:color>#9c27b0</osmand:color></extensions></wpt>
+<trk><name>L77_03_DEV_2070</name><desc>Avis 2070 : déviation entre « NIVELLES Grand Place » et « NIVELLES Athénée » || Avis 2070 – Du 23/11 au 11/12/2026 (travaux au carrefour Faubourg de Charleroi / boulevard de la Dodaine / boulevard Charles Van Pée à Nivelles). Ligne 77 (72 le week-end), vers la gare : à la rue de Saintes, continuer jusqu'aux feux et prendre en face l'avenue Général Jacques ; à droite rue Fief de Rognon et desservir le quartier des Quatre Vents en sens inverse (Vert Chemin, Place de l'Euros, rue du Zéphyr, chemin de Stoisy, chaussée de Charleroi vers le nord) ; pour reprendre, à droite avenue Général Jacques vers la gare. Vers la Grand-Place : pas de déviation. Les arrêts « Faubourg de Charleroi », « Gendarmerie », « Chemin de Stoisy », « Place de l'Euros », « Vert Chemin » et « Fief de Rognon » sont assurés aux arrêts correspondants en sens inverse. Remarque : si la traversée du carrefour en venant du Faubourg de Charleroi est fermée, prendre à droite le boulevard Charles Van Pée et directement à gauche la rue de Saintes. Tracé : morceaux des lignes 72 (avenue Général Jacques vers l'est) et 77 (quartier des Quatre Vents) pris dans leur sens ; virages imposés par l'avis ; confirmé par les positions GPS des bus depuis le 24/11.</desc><extensions><osmand:color>#9c27b0</osmand:color></extensions><trkseg>
+<trkpt lat="50.588765" lon="4.310435"/>
+<trkpt lat="50.588336" lon="4.309247"/>
+<trkpt lat="50.588326" lon="4.309112"/>
+<trkpt lat="50.588375" lon="4.309011"/>
+<trkpt lat="50.588392" lon="4.308920"/>
+<trkpt lat="50.588392" lon="4.308831"/>
+<trkpt lat="50.588355" lon="4.308689"/>
+<trkpt lat="50.588292" lon="4.308604"/>
+<trkpt lat="50.588213" lon="4.308556"/>
+<trkpt lat="50.588128" lon="4.308556"/>
+<trkpt lat="50.588029" lon="4.308616"/>
+<trkpt lat="50.587975" lon="4.308695"/>
+<trkpt lat="50.587943" lon="4.308822"/>
+<trkpt lat="50.587966" lon="4.309025"/>
+<trkpt lat="50.588031" lon="4.309151"/>
+<trkpt lat="50.588096" lon="4.309196"/>
+<trkpt lat="50.588173" lon="4.309210"/>
+<trkpt lat="50.588612" lon="4.310257"/>
+<trkpt lat="50.588933" lon="4.311198"/>
+<trkpt lat="50.589348" lon="4.312563"/>
+<trkpt lat="50.589406" lon="4.312673"/>
+<trkpt lat="50.589575" lon="4.313198"/>
+<trkpt lat="50.589798" lon="4.313628"/>
+<trkpt lat="50.590139" lon="4.314121"/>
+<trkpt lat="50.590488" lon="4.314582"/>
+<trkpt lat="50.590845" lon="4.313938"/>
+<trkpt lat="50.591194" lon="4.313508"/>
+<trkpt lat="50.591318" lon="4.313389"/>
+<trkpt lat="50.591881" lon="4.312954"/>
+<trkpt lat="50.593692" lon="4.311419"/>
+<trkpt lat="50.594200" lon="4.310749"/>
+<trkpt lat="50.594283" lon="4.310677"/>
+<trkpt lat="50.594312" lon="4.310712"/>
+<trkpt lat="50.594356" lon="4.310711"/>
+<trkpt lat="50.594399" lon="4.310623"/>
+<trkpt lat="50.594474" lon="4.310671"/>
+<trkpt lat="50.594582" lon="4.310784"/>
+<trkpt lat="50.595040" lon="4.311394"/>
+<trkpt lat="50.595757" lon="4.312290"/>
+<trkpt lat="50.595696" lon="4.312774"/>
+<trkpt lat="50.595434" lon="4.314122"/>
+<trkpt lat="50.595430" lon="4.314538"/>
+<trkpt lat="50.595504" lon="4.315208"/>
+<trkpt lat="50.595583" lon="4.315610"/>
+<trkpt lat="50.595661" lon="4.316189"/>
+<trkpt lat="50.595765" lon="4.316699"/>
+<trkpt lat="50.596185" lon="4.318506"/>
+<trkpt lat="50.595695" lon="4.318881"/>
+<trkpt lat="50.594869" lon="4.319708"/>
+<trkpt lat="50.594779" lon="4.319799"/>
+<trkpt lat="50.595030" lon="4.320303"/>
+<trkpt lat="50.595261" lon="4.320578"/>
+<trkpt lat="50.595549" lon="4.320794"/>
+<trkpt lat="50.595811" lon="4.321049"/>
+<trkpt lat="50.596190" lon="4.321549"/>
+<trkpt lat="50.596360" lon="4.321844"/>
+<trkpt lat="50.596489" lon="4.322112"/>
+<trkpt lat="50.596810" lon="4.322870"/>
+<trkpt lat="50.596874" lon="4.322959"/>
+<trkpt lat="50.596839" lon="4.323050"/>
+<trkpt lat="50.596844" lon="4.323143"/>
+<trkpt lat="50.596897" lon="4.323225"/>
+<trkpt lat="50.596969" lon="4.323239"/>
+<trkpt lat="50.597038" lon="4.323586"/>
+<trkpt lat="50.597303" lon="4.324590"/>
+<trkpt lat="50.597266" lon="4.324613"/>
+<trkpt lat="50.597230" lon="4.324672"/>
+<trkpt lat="50.597228" lon="4.324786"/>
+<trkpt lat="50.596592" lon="4.325167"/>
+<trkpt lat="50.596304" lon="4.325436"/>
+<trkpt lat="50.596060" lon="4.325854"/>
+<trkpt lat="50.595892" lon="4.326211"/>
+<trkpt lat="50.595575" lon="4.327061"/>
+<trkpt lat="50.595326" lon="4.328267"/>
+<trkpt lat="50.595238" lon="4.328578"/>
+<trkpt lat="50.594977" lon="4.329366"/>
+<trkpt lat="50.594552" lon="4.330568"/>
+<trkpt lat="50.594466" lon="4.330885"/>
+<trkpt lat="50.594398" lon="4.331228"/>
+<trkpt lat="50.594282" lon="4.331979"/>
+<trkpt lat="50.594238" lon="4.332139"/>
+<trkpt lat="50.594042" lon="4.332235"/>
+<trkpt lat="50.593786" lon="4.332251"/>
+<trkpt lat="50.593649" lon="4.332284"/>
+<trkpt lat="50.593178" lon="4.332482"/>
+<trkpt lat="50.592800" lon="4.332708"/>
+<trkpt lat="50.591456" lon="4.333986"/>
+<trkpt lat="50.591000" lon="4.334395"/>
+<trkpt lat="50.590560" lon="4.334887"/>
+<trkpt lat="50.590291" lon="4.335144"/>
+<trkpt lat="50.589995" lon="4.335386"/>
+<trkpt lat="50.589228" lon="4.336072"/>
+<trkpt lat="50.588850" lon="4.336361"/>
+<trkpt lat="50.588254" lon="4.336761"/>
+<trkpt lat="50.586846" lon="4.337605"/>
+<trkpt lat="50.586739" lon="4.337258"/>
+<trkpt lat="50.586691" lon="4.336911"/>
+<trkpt lat="50.586684" lon="4.336766"/>
+<trkpt lat="50.586642" lon="4.335376"/>
+<trkpt lat="50.586662" lon="4.335115"/>
+<trkpt lat="50.586710" lon="4.334985"/>
+<trkpt lat="50.586778" lon="4.334884"/>
+<trkpt lat="50.586902" lon="4.334783"/>
+<trkpt lat="50.588438" lon="4.333741"/>
+<trkpt lat="50.588413" lon="4.333604"/>
+<trkpt lat="50.588358" lon="4.333434"/>
+<trkpt lat="50.587961" lon="4.332518"/>
+<trkpt lat="50.588953" lon="4.331385"/>
+<trkpt lat="50.591155" lon="4.328947"/>
+<trkpt lat="50.591246" lon="4.328854"/>
+<trkpt lat="50.592270" lon="4.328158"/>
+<trkpt lat="50.593965" lon="4.327049"/>
+<trkpt lat="50.594203" lon="4.327014"/>
+<trkpt lat="50.594858" lon="4.327010"/>
+<trkpt lat="50.595361" lon="4.327025"/>
+<trkpt lat="50.595575" lon="4.327061"/>
+<trkpt lat="50.595300" lon="4.328367"/>
+<trkpt lat="50.594977" lon="4.329366"/>
+<trkpt lat="50.594552" lon="4.330568"/>
+<trkpt lat="50.594466" lon="4.330885"/>
+<trkpt lat="50.594398" lon="4.331228"/>
+<trkpt lat="50.594282" lon="4.331979"/>
+<trkpt lat="50.594010" lon="4.332960"/>
+<trkpt lat="50.593969" lon="4.333309"/>
+<trkpt lat="50.593956" lon="4.333711"/>
+<trkpt lat="50.594011" lon="4.334210"/>
+<trkpt lat="50.594058" lon="4.334484"/>
+<trkpt lat="50.594163" lon="4.334914"/>
+<trkpt lat="50.594650" lon="4.336537"/>
+<trkpt lat="50.594638" lon="4.336639"/>
+<trkpt lat="50.594659" lon="4.336704"/>
+<trkpt lat="50.595180" lon="4.338275"/>
+<trkpt lat="50.595383" lon="4.338839"/>
+<trkpt lat="50.595529" lon="4.339111"/>
+<trkpt lat="50.595655" lon="4.339477"/>
+<trkpt lat="50.597715" lon="4.345717"/>
+<trkpt lat="50.598544" lon="4.348280"/>
+<trkpt lat="50.598538" lon="4.348392"/>
+<trkpt lat="50.598819" lon="4.349275"/>
+<trkpt lat="50.598890" lon="4.349639"/>
+<trkpt lat="50.598937" lon="4.349598"/>
+<trkpt lat="50.599039" lon="4.349290"/>
+<trkpt lat="50.599037" lon="4.349208"/>
+<trkpt lat="50.599061" lon="4.349087"/>
+<trkpt lat="50.599085" lon="4.348797"/>
+<trkpt lat="50.599193" lon="4.343382"/>
+<trkpt lat="50.599241" lon="4.338510"/>
+<trkpt lat="50.599279" lon="4.336551"/>
+<trkpt lat="50.599370" lon="4.335359"/>
+<trkpt lat="50.599397" lon="4.335392"/>
+<trkpt lat="50.599441" lon="4.335388"/>
+<trkpt lat="50.599476" lon="4.335327"/>
+<trkpt lat="50.599542" lon="4.335337"/>
+<trkpt lat="50.599630" lon="4.335439"/>
+<trkpt lat="50.600628" lon="4.335636"/>
+<trkpt lat="50.600689" lon="4.335602"/>
+<trkpt lat="50.601675" lon="4.335832"/>
+<trkpt lat="50.601888" lon="4.335913"/>
+<trkpt lat="50.601930" lon="4.336004"/>
+<trkpt lat="50.602036" lon="4.336463"/>
+<trkpt lat="50.602112" lon="4.336672"/>
+<trkpt lat="50.602439" lon="4.337368"/>
+<trkpt lat="50.602600" lon="4.337765"/>
+<trkpt lat="50.602729" lon="4.338197"/>
+<trkpt lat="50.602971" lon="4.339177"/>
+<trkpt lat="50.603082" lon="4.339481"/>
+<trkpt lat="50.603766" lon="4.340514"/>
+<trkpt lat="50.602737" lon="4.341921"/>
+<trkpt lat="50.602416" lon="4.342438"/>
+<trkpt lat="50.602336" lon="4.342634"/>
+<trkpt lat="50.601824" lon="4.343707"/>
+<trkpt lat="50.601578" lon="4.344351"/>
+<trkpt lat="50.601394" lon="4.344927"/>
+<trkpt lat="50.601130" lon="4.345990"/>
+<trkpt lat="50.600631" lon="4.348257"/>
+<trkpt lat="50.600344" lon="4.349883"/>
+<trkpt lat="50.599989" lon="4.351749"/>
+<trkpt lat="50.599938" lon="4.352104"/>
+<trkpt lat="50.599940" lon="4.352428"/>
+<trkpt lat="50.599974" lon="4.352613"/>
+<trkpt lat="50.600069" lon="4.352940"/>
+<trkpt lat="50.600176" lon="4.352906"/>
+<trkpt lat="50.600343" lon="4.352811"/>
+<trkpt lat="50.600928" lon="4.352475"/>
+<trkpt lat="50.601178" lon="4.352305"/>
+<trkpt lat="50.602321" lon="4.351240"/>
+<trkpt lat="50.602755" lon="4.350670"/>
+<trkpt lat="50.603099" lon="4.350150"/>
+<trkpt lat="50.603284" lon="4.349841"/>
+<trkpt lat="50.603374" lon="4.349602"/>
+<trkpt lat="50.603454" lon="4.349259"/>
+<trkpt lat="50.603552" lon="4.348962"/>
+<trkpt lat="50.604166" lon="4.347627"/>
+<trkpt lat="50.604387" lon="4.347083"/>
+<trkpt lat="50.604653" lon="4.346077"/>
+<trkpt lat="50.604686" lon="4.346032"/>
+<trkpt lat="50.604735" lon="4.346008"/>
+<trkpt lat="50.605046" lon="4.346044"/>
+<trkpt lat="50.605438" lon="4.345911"/>
+<trkpt lat="50.605601" lon="4.345790"/>
+<trkpt lat="50.605864" lon="4.345500"/>
+<trkpt lat="50.605893" lon="4.345674"/>
+<trkpt lat="50.605919" lon="4.346212"/>
+<trkpt lat="50.605985" lon="4.346766"/>
+<trkpt lat="50.606368" lon="4.348821"/>
+<trkpt lat="50.606558" lon="4.350019"/>
+<trkpt lat="50.606645" lon="4.350444"/>
+<trkpt lat="50.606761" lon="4.351868"/>
+<trkpt lat="50.606761" lon="4.352637"/>
+<trkpt lat="50.606706" lon="4.353856"/>
+<trkpt lat="50.606706" lon="4.354215"/>
+<trkpt lat="50.606725" lon="4.354759"/>
+<trkpt lat="50.606776" lon="4.355315"/>
+<trkpt lat="50.606836" lon="4.355728"/>
+<trkpt lat="50.607201" lon="4.357424"/>
+<trkpt lat="50.607783" lon="4.359895"/>
+<trkpt lat="50.607806" lon="4.360425"/>
+<trkpt lat="50.607779" lon="4.360748"/>
+<trkpt lat="50.607713" lon="4.361087"/>
+<trkpt lat="50.608004" lon="4.361336"/>
+<trkpt lat="50.608225" lon="4.361494"/>
+<trkpt lat="50.608598" lon="4.361695"/>
+<trkpt lat="50.608834" lon="4.361873"/>
+<trkpt lat="50.609189" lon="4.362292"/>
+<trkpt lat="50.609349" lon="4.362525"/>
+<trkpt lat="50.609506" lon="4.362946"/>
+<trkpt lat="50.609831" lon="4.364002"/>
+<trkpt lat="50.610035" lon="4.364748"/>
+<trkpt lat="50.610081" lon="4.364880"/>
+<trkpt lat="50.610155" lon="4.365006"/>
+<trkpt lat="50.610224" lon="4.365075"/>
+<trkpt lat="50.610296" lon="4.365111"/>
+<trkpt lat="50.610366" lon="4.365084"/>
+<trkpt lat="50.610492" lon="4.364984"/>
+<trkpt lat="50.610552" lon="4.364817"/>
+<trkpt lat="50.610835" lon="4.363742"/>
+<trkpt lat="50.611141" lon="4.362963"/>
+<trkpt lat="50.611264" lon="4.362698"/>
+<trkpt lat="50.611488" lon="4.362111"/>
+<trkpt lat="50.611672" lon="4.361499"/>
+<trkpt lat="50.612201" lon="4.358950"/>
+<trkpt lat="50.612559" lon="4.357669"/>
+<trkpt lat="50.612707" lon="4.357032"/>
+<trkpt lat="50.613029" lon="4.354898"/>
+<trkpt lat="50.613339" lon="4.354193"/>
+<trkpt lat="50.613420" lon="4.353927"/>
+<trkpt lat="50.613423" lon="4.353698"/>
+<trkpt lat="50.613373" lon="4.352920"/>
+</trkseg></trk>
+<extensions><osmand:color>#9c27b0</osmand:color><osmand:width>bold</osmand:width><osmand:show_arrows>true</osmand:show_arrows></extensions>
+</gpx>
