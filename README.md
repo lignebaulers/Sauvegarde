@@ -18,4 +18,4 @@ Si tu avais déjà un dossier TEC_Parcours dans OsmAnd, supprime-le d'abord.
 
 Outil non officiel, fait à partir des données ouvertes du TEC (GTFS) et des avis affichés au dépôt. Le papier au dépôt et la signalisation priment toujours.
 
-Version actuelle : sauvegarde du 30/11/2026 (v33, appli v31), 386 trajets + zones d'attente ; dont 35 trajets à vide BÊTA (dossier HLP_beta, orange, à confirmer).
+Version actuelle : sauvegarde du 30/11/2026 (v33, appli v31), 386 trajets + zones d'attente ; dont 35 trajets à vide BÊTA (dossier HLP_beta, orange, à confirmer). Avis du tableau mis à jour le 04/12/2026 (sauvegarde OsmAnd inchangée).
