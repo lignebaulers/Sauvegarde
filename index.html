@@ -2316,7 +2316,7 @@ function parseSvc(head,lines){const Hd=head.join('\n'),g=r=>(r.exec(Hd)||[])[1]|
   const s={num:g(/No:\s*(\d+)/),periode:g(/P[ée]riode\s+([A-Za-zÀ-ÿ' -]+?)(?:\s{2,}|\n|$)/),prise:g(/Prise:\s*(\d{1,2}:\d{2})/),fin:g(/Remise:\s*(\d{1,2}:\d{2})/)};
   {const m=/Valable[\s\S]{0,200}?(\d{1,2})\/(\d{1,2})\/(\d{4})/.exec(Hd);if(m)s.from=`${m[3]}-${m[2].padStart(2,'0')}-${m[1].padStart(2,'0')}`}
   {const P=[...Hd.matchAll(/Prise:\s*(\d{1,2}:\d{2})\s*Remise:\s*(\d{1,2}:\d{2})/g)];if(P.length>1)s.parts=P.map(m=>m[1]+'–'+m[2])}
-  const ST=/^(.*?)[.\s]*(\d{1,2}:\d{2})\s?[a-z]?$/,B=[];let cur=null,trip=false;
+  const ST=/^(.*?)[.\s]*(\d{1,2}:\d{2})\s?[a-zA-Z]?$/,B=[];let cur=null,trip=false;
   for(const t0 of lines){const t=t0.replace(/\s+/g,' ').trim();if(!t)continue;
     if(/^(Prise|Fin) de service|^Coupure/i.test(t)||/^Notes?\s*:/i.test(t)){cur=null;trip=false;continue}
     if(/HASTUS|\d{1,2}\/\d{1,2}\/\d{4}|Valable|Voiture\s*:/i.test(t))continue;
