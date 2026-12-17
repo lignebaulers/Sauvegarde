@@ -18,4 +18,4 @@ Si tu avais déjà un dossier TEC_Parcours dans OsmAnd, supprime-le d'abord.
 
 Outil non officiel, fait à partir des données ouvertes du TEC (GTFS) et des avis affichés au dépôt. Le papier au dépôt et la signalisation priment toujours.
 
-Version actuelle : sauvegarde du 09/12/2026 (v34, appli v31), 389 trajets + zones d'attente ; dont 35 trajets à vide BÊTA (dossier HLP_beta, orange, à confirmer). Nouveau : avis 2081 (ligne 19 vers Ottignies, Genappe, du 08/12 au 11/12) : L19_02, L19_07 et L19_09 déviés. Avis 2067 (Nivelles, rue de la Fonderie) terminé. Avis du tableau mis à jour le 09/12/2026.
+Version actuelle : sauvegarde du 17/12/2026 (v35, appli v31), 389 trajets + zones d'attente ; dont 35 trajets à vide BÊTA (dossier HLP_beta, orange, à confirmer). Avis 2069 (Genappe, E4) valable jusqu'au 31/01/2027. Avis du tableau du 17/12/2026 en cours d'ajout.
