@@ -18,4 +18,4 @@ Si tu avais déjà un dossier TEC_Parcours dans OsmAnd, supprime-le d'abord.
 
 Outil non officiel, fait à partir des données ouvertes du TEC (GTFS) et des avis affichés au dépôt. Le papier au dépôt et la signalisation priment toujours.
 
-Version actuelle : sauvegarde du 17/12/2026 (v36, appli v32), 409 trajets + zones d'attente ; dont 36 trajets à vide BÊTA (dossier HLP_beta, orange, à confirmer). Nouveau : avis 2085 (75, Waterloo), 2086 (19 Glabais, 28, 53, Genappe, du 18/12 au 21/12 à 12 h), 26L433 (71-72, Manage, 18/12 de 12 h à 16 h), 2087 (73, Nivelles, 19/12 de 16 h à 22 h), 7449 (19, Loupoigne). Avis 2069 (E4, Genappe) jusqu'au 31/01/2027. Avis 1063 et 1173 terminés. Avis du tableau mis à jour le 17/12/2026.
+Version actuelle : sauvegarde du 26/12/2026 (v37, appli v33), 423 trajets + zones d'attente ; dont 37 trajets à vide BÊTA (dossier HLP_beta, orange, à confirmer). Nouveau : avis cd7458 (22, 36, 125 : Wavre, rue Provinciale fermée au pont de l'E411, du 11/01/2027 au 19/03/2027 ; fichiers « _cd7458 », utilisés par l'appli seulement à ces dates ; tracé calculé, à confirmer). Avis 1027, 4837 et 2062 revus au tableau le 26/12 : inchangés.
