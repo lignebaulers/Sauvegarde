@@ -18,4 +18,4 @@ Si tu avais déjà un dossier TEC_Parcours dans OsmAnd, supprime-le d'abord.
 
 Outil non officiel, fait à partir des données ouvertes du TEC (GTFS) et des avis affichés au dépôt. Le papier au dépôt et la signalisation priment toujours.
 
-Version actuelle : sauvegarde du 26/12/2026 (v37, appli v33), 423 trajets + zones d'attente ; dont 37 trajets à vide BÊTA (dossier HLP_beta, orange, à confirmer). Nouveau : avis cd7458 (22, 36, 125 : Wavre, rue Provinciale fermée au pont de l'E411, du 11/01/2027 au 19/03/2027 ; fichiers « _cd7458 », utilisés par l'appli seulement à ces dates ; tracé calculé, à confirmer). Avis 1027, 4837 et 2062 revus au tableau le 26/12 : inchangés.
+Version actuelle : sauvegarde du 29/12/2026 (v38, appli v33), 425 trajets + zones d'attente ; dont 37 trajets à vide BÊTA (dossier HLP_beta, orange, à confirmer). Nouveau : 2 trajets à vide entre lignes (Haut-le-pied) : Nivelles Gare → Joseph Luns (parcours 19 + 76, demi-tour au rond-point de la rue Joseph Luns pour repartir dans le sens de la 76) et Ottignies Gare → Louvain-la-Neuve Gare d'Autobus quai 4 (parcours de la 39). Dépôt → Ottignies : début refait depuis la sortie de l'avenue de l'Europe.

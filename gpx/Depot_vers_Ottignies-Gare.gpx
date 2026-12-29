@@ -1,21 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Guidage lignes TEC" xmlns="http://www.topografix.com/GPX/1/1" xmlns:osmand="https://osmand.net">
-<metadata><name>Depot_vers_Ottignies-Gare</name><desc>Dépôt Baulers vers OTTIGNIES Gare – trajet « (11-19-20 ) Dépôt Baulers vers départ ligne 19-20-11- gare Ottignies » enregistré par un collègue (Wikiloc) : https://www.wikiloc.com/wikiloc/view.do?id=19671185 – fin refaite le 05/11/2026 : la gare de bus est avenue des Droits de l'Homme (avis 7037) ; au rond-point de la N237, tout droit, puis le même chemin que les lignes 11, 33 et E1 jusqu'à l'arrêt (signalé par un chauffeur)</desc></metadata>
+<metadata><name>Depot_vers_Ottignies-Gare</name><desc>Dépôt Baulers vers OTTIGNIES Gare – trajet « (11-19-20 ) Dépôt Baulers vers départ ligne 19-20-11- gare Ottignies » enregistré par un collègue (Wikiloc) : https://www.wikiloc.com/wikiloc/view.do?id=19671185 – fin refaite le 05/11/2026 : la gare de bus est avenue des Droits de l'Homme (avis 7037) ; au rond-point de la N237, tout droit, puis le même chemin que les lignes 11, 33 et E1 jusqu'à l'arrêt (signalé par un chauffeur) – début refait le 29/12/2026 : sortie par l'avenue de l'Europe, puis le même chemin que les trajets roulés dépôt → Nivelles Gare jusqu'à la N27 (le trajet Wikiloc ne commençait qu'à 250 m de la sortie).</desc></metadata>
 <wpt lat="50.672146" lon="4.572195"><name>Arrivée : OTTIGNIES Gare - Av. Droits de l'Homme</name><type>Dépôt</type><extensions><osmand:icon>special_flag_finish</osmand:icon><osmand:color>#0b6e65</osmand:color></extensions></wpt>
-<trk><name>Depot_vers_Ottignies-Gare</name><desc>Dépôt Baulers vers OTTIGNIES Gare – trajet « (11-19-20 ) Dépôt Baulers vers départ ligne 19-20-11- gare Ottignies » enregistré par un collègue (Wikiloc) : https://www.wikiloc.com/wikiloc/view.do?id=19671185 – fin refaite le 05/11/2026 : la gare de bus est avenue des Droits de l'Homme (avis 7037) ; au rond-point de la N237, tout droit, puis le même chemin que les lignes 11, 33 et E1 jusqu'à l'arrêt (signalé par un chauffeur)</desc><extensions><osmand:color>#0b6e65</osmand:color></extensions><trkseg>
-<trkpt lat="50.611383" lon="4.336425"/>
-<trkpt lat="50.611282" lon="4.336541"/>
-<trkpt lat="50.611181" lon="4.336611"/>
-<trkpt lat="50.611045" lon="4.336501"/>
-<trkpt lat="50.610926" lon="4.336569"/>
-<trkpt lat="50.610808" lon="4.336573"/>
-<trkpt lat="50.610715" lon="4.336599"/>
-<trkpt lat="50.610601" lon="4.336621"/>
-<trkpt lat="50.610398" lon="4.336476"/>
-<trkpt lat="50.610308" lon="4.336414"/>
-<trkpt lat="50.610204" lon="4.336378"/>
-<trkpt lat="50.610088" lon="4.336303"/>
-<trkpt lat="50.609969" lon="4.336219"/>
+<trk><name>Depot_vers_Ottignies-Gare</name><desc>Dépôt Baulers vers OTTIGNIES Gare – trajet « (11-19-20 ) Dépôt Baulers vers départ ligne 19-20-11- gare Ottignies » enregistré par un collègue (Wikiloc) : https://www.wikiloc.com/wikiloc/view.do?id=19671185 – fin refaite le 05/11/2026 : la gare de bus est avenue des Droits de l'Homme (avis 7037) ; au rond-point de la N237, tout droit, puis le même chemin que les lignes 11, 33 et E1 jusqu'à l'arrêt (signalé par un chauffeur) – début refait le 29/12/2026 : sortie par l'avenue de l'Europe, puis le même chemin que les trajets roulés dépôt → Nivelles Gare jusqu'à la N27 (le trajet Wikiloc ne commençait qu'à 250 m de la sortie).</desc><extensions><osmand:color>#0b6e65</osmand:color></extensions><trkseg>
+<trkpt lat="50.613382" lon="4.334739"/>
+<trkpt lat="50.613402" lon="4.334584"/>
+<trkpt lat="50.613406" lon="4.334407"/>
+<trkpt lat="50.613916" lon="4.333608"/>
+<trkpt lat="50.614042" lon="4.333398"/>
+<trkpt lat="50.615428" lon="4.331542"/>
+<trkpt lat="50.616609" lon="4.329922"/>
+<trkpt lat="50.617449" lon="4.328672"/>
+<trkpt lat="50.617892" lon="4.328082"/>
+<trkpt lat="50.618246" lon="4.327556"/>
+<trkpt lat="50.618389" lon="4.327390"/>
+<trkpt lat="50.618617" lon="4.327304"/>
+<trkpt lat="50.618688" lon="4.327031"/>
+<trkpt lat="50.618647" lon="4.326779"/>
+<trkpt lat="50.618573" lon="4.326612"/>
+<trkpt lat="50.618440" lon="4.326596"/>
+<trkpt lat="50.618181" lon="4.326795"/>
+<trkpt lat="50.618174" lon="4.326972"/>
+<trkpt lat="50.618137" lon="4.327315"/>
+<trkpt lat="50.617613" lon="4.328222"/>
+<trkpt lat="50.617306" lon="4.328780"/>
+<trkpt lat="50.616074" lon="4.330582"/>
+<trkpt lat="50.615302" lon="4.331644"/>
+<trkpt lat="50.614366" lon="4.332851"/>
+<trkpt lat="50.613957" lon="4.333414"/>
+<trkpt lat="50.613719" lon="4.333672"/>
+<trkpt lat="50.612793" lon="4.334836"/>
+<trkpt lat="50.612190" lon="4.335448"/>
+<trkpt lat="50.610774" lon="4.336928"/>
+<trkpt lat="50.610063" lon="4.336435"/>
 <trkpt lat="50.609748" lon="4.336025"/>
 <trkpt lat="50.609645" lon="4.335925"/>
 <trkpt lat="50.609529" lon="4.335827"/>
