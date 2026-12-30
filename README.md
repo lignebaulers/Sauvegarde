@@ -18,4 +18,4 @@ Si tu avais déjà un dossier TEC_Parcours dans OsmAnd, supprime-le d'abord.
 
 Outil non officiel, fait à partir des données ouvertes du TEC (GTFS) et des avis affichés au dépôt. Le papier au dépôt et la signalisation priment toujours.
 
-Version actuelle : sauvegarde du 29/12/2026 (v38, appli v33), 425 trajets + zones d'attente ; dont 37 trajets à vide BÊTA (dossier HLP_beta, orange, à confirmer). Nouveau : 2 trajets à vide entre lignes (Haut-le-pied) : Nivelles Gare → Joseph Luns (parcours 19 + 76, demi-tour au rond-point de la rue Joseph Luns pour repartir dans le sens de la 76) et Ottignies Gare → Louvain-la-Neuve Gare d'Autobus quai 4 (parcours de la 39). Dépôt → Ottignies : début refait depuis la sortie de l'avenue de l'Europe.
+Version actuelle : sauvegarde du 30/12/2026 (v39, appli v34), 429 trajets + zones d'attente ; dont 37 trajets à vide BÊTA (dossier HLP_beta, orange, à confirmer). Nouveau : avis 2091 (ligne 73, Villers-Perwin, travaux place Communale, du 04/01 au 08/01/2027) : 4 déviations datées par le chemin de la Mé et la rue Alphonse Planche, calculées, à confirmer. Tableau lu le 30/12.
